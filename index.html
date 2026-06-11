@@ -1,0 +1,493 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Peru Cafe in Damietta - Premium coffee, gourmet desserts and a refined atmosphere. Open daily 8:00 AM - 2:00 AM.">
+    <meta property="og:title" content="Peru Cafe | More Than Just Coffee">
+    <meta property="og:description" content="Premium coffee, gourmet desserts and a refined atmosphere in Damietta.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Peru Cafe | More Than Just Coffee</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/jpg" href="image/logo.jpg">
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-spinner">
+                <svg viewBox="0 0 100 100" class="loader-svg">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#D4A574" stroke-width="2" stroke-dasharray="200" stroke-dashoffset="200" class="loader-circle"/>
+                </svg>
+            </div>
+            <p class="loader-text">PERU CAFE</p>
+            <p class="loader-sub">Loading Experience...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <svg class="logo-svg" viewBox="0 0 100 100" width="45" height="45">
+                    <path d="M20,70 Q50,20 80,70" fill="none" stroke="#5D3A1A" stroke-width="3" stroke-linecap="round"/>
+                    <ellipse cx="50" cy="55" rx="8" ry="12" fill="#A67B5B" stroke="#5D3A1A" stroke-width="2"/>
+                    <line x1="50" y1="43" x2="50" y2="67" stroke="#5D3A1A" stroke-width="2"/>
+                </svg>
+                <span class="logo-text">PERU</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-logo-3d">
+                <svg class="hero-logo-svg" viewBox="0 0 200 200" width="150" height="150">
+                    <defs>
+                        <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#D4A574"/>
+                            <stop offset="100%" stop-color="#A67B5B"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M40,140 Q100,40 160,140" fill="none" stroke="url(#logoGrad)" stroke-width="4" stroke-linecap="round"/>
+                    <ellipse cx="100" cy="110" rx="16" ry="24" fill="url(#logoGrad)" stroke="#5D3A1A" stroke-width="2"/>
+                    <line x1="100" y1="86" x2="100" y2="134" stroke="#5D3A1A" stroke-width="2"/>
+                </svg>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line" data-text="PERU">PERU</span>
+                <span class="title-sub">CAFE</span>
+            </h1>
+            <p class="hero-tagline">More Than Just Coffee</p>
+            <p class="hero-desc">Experience the art of premium coffee in an atmosphere of refined elegance</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">
+                    <i class="fas fa-utensils"></i>
+                    Explore Menu
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i class="fas fa-map-marker-alt"></i>
+                    Find Us
+                </a>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+            </div>
+        </div>
+        <div class="hero-particles" id="particles"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Story</span>
+                <h2 class="section-title">About Peru Cafe</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&q=80" alt="Peru Cafe Interior" class="about-img" loading="lazy" decoding="async">
+                        <div class="about-img-frame"></div>
+                        <div class="about-img-badge">
+                            <i class="fas fa-award"></i>
+                            <span>Since 2020</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3 class="about-subtitle">A Haven of Luxury & Taste</h3>
+                    <p class="about-paragraph">
+                        Nestled in the heart of Damietta, <strong>Peru Cafe</strong> is more than just a coffee shop â€” it is a sanctuary of sophistication where every detail is crafted to perfection. From the moment you step through our doors, you are enveloped in an atmosphere of warmth, elegance, and the rich aroma of freshly brewed premium coffee.
+                    </p>
+                    <p class="about-paragraph">
+                        Whether you seek a serene morning breakfast, a productive afternoon meeting, or an intimate evening gathering with friends, Peru Cafe offers the perfect backdrop. Our meticulously curated menu features artisanal coffee, gourmet pastries, and exquisite desserts, each prepared with the finest ingredients and an unwavering commitment to excellence.
+                    </p>
+                    <p class="about-paragraph">
+                        At Peru Cafe, we believe that every cup tells a story, every bite is an experience, and every visit should feel like coming home â€” to a home that understands luxury, comfort, and the timeless pleasure of great company.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-coffee"></i>
+                            </div>
+                            <div class="feature-info">
+                                <span class="feature-title">Premium Coffee</span>
+                                <span class="feature-desc">Artisanal blends</span>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <div class="feature-info">
+                                <span class="feature-title">Gourmet Dining</span>
+                                <span class="feature-desc">Fine ingredients</span>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-wifi"></i>
+                            </div>
+                            <div class="feature-info">
+                                <span class="feature-title">Free WiFi</span>
+                                <span class="feature-desc">Stay connected</span>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-music"></i>
+                            </div>
+                            <div class="feature-info">
+                                <span class="feature-title">Ambient Music</span>
+                                <span class="feature-desc">Perfect vibes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Selection</span>
+                <h2 class="section-title">The Menu</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="menu-tabs-wrapper">
+                <button class="menu-tab-scroll left" id="tabScrollLeft" title="Scroll menu tabs left" aria-label="Scroll menu tabs left">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="menu-tabs" id="menuTabs">
+                    <button class="menu-tab active" data-category="all">All</button>
+                    <button class="menu-tab" data-category="waffles">Waffles</button>
+                    <button class="menu-tab" data-category="croissants">Croissants</button>
+                    <button class="menu-tab" data-category="mojitos">Mojitos</button>
+                    <button class="menu-tab" data-category="matcha">Matcha</button>
+                    <button class="menu-tab" data-category="icecream">Ice Cream</button>
+                    <button class="menu-tab" data-category="smoothies">Smoothies</button>
+                    <button class="menu-tab" data-category="freshjuice">Fresh Juice</button>
+                    <button class="menu-tab" data-category="specials">Peru Specials</button>
+                    <button class="menu-tab" data-category="boba">Boba</button>
+                    <button class="menu-tab" data-category="milkshakes">Milkshakes</button>
+                    <button class="menu-tab" data-category="sandwiches">Sandwiches</button>
+                    <button class="menu-tab" data-category="frappe">Frappe</button>
+                    <button class="menu-tab" data-category="desserts">Desserts</button>
+                    <button class="menu-tab" data-category="pancakes">Pancakes</button>
+                    <button class="menu-tab" data-category="croissants2">Sweet Croissants</button>
+                    <button class="menu-tab" data-category="coffee">Coffee</button>
+                    <button class="menu-tab" data-category="hotdrinks">Hot Drinks</button>
+                    <button class="menu-tab" data-category="chimney">Chimney</button>
+                    <button class="menu-tab" data-category="lattes">Lattes</button>
+                    <button class="menu-tab" data-category="offers">Offers</button>
+                </div>
+                <button class="menu-tab-scroll right" id="tabScrollRight" title="Scroll menu tabs right" aria-label="Scroll menu tabs right">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="menu-grid" id="menuGrid"></div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">What They Say</span>
+                <h2 class="section-title">Customer Reviews</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="testimonials-rating">
+                <div class="rating-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <span class="rating-text">5.0 Average Rating</span>
+                <span class="rating-count">Based on 200+ reviews</span>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Absolutely the best cafe in Damietta! The Lotus Waffle is out of this world, and the ambiance is perfect for both work meetings and casual hangouts. Peru Cafe has become my second home."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar author-avatar--amber">A</div>
+                        <div class="author-info">
+                            <h4>Ahmed Hassan</h4>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The attention to detail here is remarkable. From the perfectly crafted Spanish Latte to the elegant interior design, every visit feels like a luxury experience. Highly recommend the Pistachio Cheesecake!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar author-avatar--gold">S</div>
+                        <div class="author-info">
+                            <h4>Sarah Mohamed</h4>
+                            <span>Food Blogger</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"I bring all my business meetings here. The quiet atmosphere, excellent WiFi, and premium coffee make it the perfect spot. The staff is incredibly professional and welcoming."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar author-avatar--reverse">K</div>
+                        <div class="author-info">
+                            <h4>Karim El-Sayed</h4>
+                            <span>Business Owner</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The Dubai Chimney Cake is a masterpiece! I've tried desserts all over Egypt, and Peru Cafe's creations are truly on another level. The combination of flavors is simply divine."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar author-avatar--cocoa">N</div>
+                        <div class="author-info">
+                            <h4>Noura Ibrahim</h4>
+                            <span>Dessert Enthusiast</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"A hidden gem in Damietta! The matcha selection is incredible â€” the Iced Spanish Latte Matcha is my absolute favorite. The cafe's aesthetic is Instagram-worthy in every corner."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar author-avatar--deep">L</div>
+                        <div class="author-info">
+                            <h4>Laila Mostafa</h4>
+                            <span>University Student</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"From breakfast to late-night cravings, Peru Cafe never disappoints. The 4 Chimney Cake offer is amazing value, and the quality remains consistently excellent. Best cafe experience in the city!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar author-avatar--warm">O</div>
+                        <div class="author-info">
+                            <h4>Omar Farouk</h4>
+                            <span>Local Resident</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Get In Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Opening Hours</h3>
+                        <p class="contact-detail">Daily: 8:00 AM - 2:00 AM</p>
+                        <p class="contact-note">Open every day for your convenience</p>
+                        <div class="contact-status open">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Currently Open</span>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p class="contact-detail">01022204504</p>
+                        <p class="contact-note">Call us for reservations or inquiries</p>
+                        <a href="tel:01022204504" class="contact-btn">
+                            <i class="fas fa-phone-alt"></i>
+                            Call Now
+                        </a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Location</h3>
+                        <p class="contact-detail">GR55+JQ7, Abd El-Azeem, Wazer</p>
+                        <p class="contact-note">Qism Damietta, Damietta Governorate</p>
+                        <a href="https://maps.app.goo.gl/AaAvvY1yUBGbL9h89" target="_blank" rel="noopener noreferrer" class="contact-btn">
+                            <i class="fas fa-directions"></i>
+                            Get Directions
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <div class="map-wrapper">
+                        <iframe
+                            class="map-frame"
+                            src="https://www.google.com/maps?q=Peru+Cafe+Damietta&output=embed"
+                            width="100%"
+                            height="100%"
+                            title="Peru Cafe Location on Google Maps"
+                            loading="lazy">
+                        </iframe>
+                        <div class="map-overlay">
+                            <a href="https://maps.app.goo.gl/AaAvvY1yUBGbL9h89" target="_blank" rel="noopener noreferrer" class="map-btn">
+                                <i class="fas fa-external-link-alt"></i>
+                                Open in Google Maps
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-social">
+                    <h3>Follow Us</h3>
+                    <p class="social-desc">Stay updated with our latest offerings and behind-the-scenes moments</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1E1setTxeo/" target="_blank" rel="noopener noreferrer" class="social-link facebook">
+                            <div class="social-icon">
+                                <i class="fab fa-facebook-f"></i>
+                            </div>
+                            <span class="social-name">Facebook</span>
+                            <span class="social-handle">@perucafe</span>
+                        </a>
+                        <a href="https://www.instagram.com/perucafe.eg" target="_blank" rel="noopener noreferrer" class="social-link instagram">
+                            <div class="social-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <span class="social-name">Instagram</span>
+                            <span class="social-handle">@perucafe.eg</span>
+                        </a>
+                        <a href="tel:01022204504" class="social-link phone">
+                            <div class="social-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <span class="social-name">Phone</span>
+                            <span class="social-handle">01022204504</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <svg class="footer-logo-svg" viewBox="0 0 100 100" width="60" height="60">
+                        <path d="M20,70 Q50,20 80,70" fill="none" stroke="#D4A574" stroke-width="3" stroke-linecap="round"/>
+                        <ellipse cx="50" cy="55" rx="8" ry="12" fill="#A67B5B" stroke="#D4A574" stroke-width="1.5"/>
+                        <line x1="50" y1="43" x2="50" y2="67" stroke="#D4A574" stroke-width="1.5"/>
+                    </svg>
+                    <div class="footer-brand-text">
+                        <h3>PERU CAFE</h3>
+                        <p class="footer-tagline">More Than Just Coffee</p>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#testimonials">Reviews</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/share/1E1setTxeo/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/perucafe.eg" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="tel:01022204504" aria-label="Phone">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Peru Cafe. All Rights Reserved. | Crafted with <i class="fas fa-heart"></i> in Damietta</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
